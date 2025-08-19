@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <title>For You</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="home">
+  <!-- Background -->
+  <div class="bg">
+    <div class="gradient"></div>
+    <div class="aurora-gold"></div>
+    <div class="noise"></div>
+    <div class="hearts-layer" aria-hidden="true"></div>
+  </div>
+
+  <!-- Hero -->
+  <main id="hero" class="hero" role="main" aria-labelledby="headline">
+    <!-- Ambient orbs -->
+    <div class="orbs" aria-hidden="true"></div>
+
+    <!-- Dog + cat silhouettes -->
+    <svg class="silhouette silhouette--dog" viewBox="0 0 120 80" aria-hidden="true">
+      <path d="M18 60 q8-12 18-12 h20 q10 0 18 12 v8 h-74z
+               M30 52 q-6-10 6-16 q6-2 12 4 q-8 2-12 6 z
+               M74 48 q12-2 18 6 q-10 2-18-6 z
+               M60 28 q-2-10 8-16 q10 2 16 10 q-6 4-12 10 z"
+            fill="rgba(255,255,255,.06)"/>
+    </svg>
+
+    <svg class="silhouette silhouette--cat" viewBox="0 0 120 80" aria-hidden="true">
+      <path d="M40 60 q8-20 22-20 q14 0 22 20 v8 h-44z
+               M62 38 q-2-8 4-14 q8 4 10 12 z
+               M52 40 q-8-12 -2-22 q10 4 12 12 z
+               M78 40 q10-12 6-22 q-12 6 -14 14 z"
+            fill="rgba(255,255,255,.06)"/>
+    </svg>
+
+    <!-- Copy -->
+    <div class="copy">
+      <h1 id="headline" data-text="Sunlight to starlight."></h1>
+      <div class="caret" aria-hidden="true"></div>
+      <h2 id="subline" data-text="Black & white, with a warm gold glow—just like your vibe."></h2>
+      <p class="aftershock" data-text="From Deathball to Discord to real life—some matches change everything."></p>
+      <p class="ink-reveal">Loyal like a dog, calm like a cat—and somehow both at once.</p>
+    </div>
+
+    <!-- Scroll hint -->
+    <button class="scroll-hint" id="scrollHint" aria-label="Scroll to start">
+      <span>Scroll to start</span>
+      <div class="arrow"></div>
+    </button>
+
+    <!-- Coffee‑warm glint in corner -->
+    <div class="corner-glow" aria-hidden="true"></div>
+  </main>
+
+  <!-- Toast beat -->
+  <section id="toast" class="toast" aria-label="A golden toast">
+    <div class="beer">
+      <div class="beer-fill"></div>
+      <div class="beer-foam"></div>
+      <div class="beer-glow"></div>
+      <div class="bubbles" aria-hidden="true"></div>
+    </div>
+    <p class="toast-line">Here’s to the afternoons and evenings—and the friendship that never quits.</p>
+
+    <button class="cta" id="toMessages" aria-label="Open your messages">
+      ✨ Open your messages
+    </button>
+  </section>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
